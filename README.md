@@ -6,8 +6,6 @@ I think in **system topology rather than rote syntax**. Quizzing me on textbook 
 
 I operate mostly in user-facing and full-stack software, but I never treat the layers underneath as black boxes. Whether it's database query cascades or packet overhead, I build with physical constraints in mind. Leveraging modern AI-augmented workflows, I treat the programming language as an interchangeable lens rather than a barrier.
 
-* **Exploring:** Decentralized protocols and sovereign architectures from the ground up—solving real-world censorship and financial isolation constraints.
-
 ---
 
 <p align="left">
